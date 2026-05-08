@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Digital Clock</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <nav class="flex justify-between items-center shadow">
+          <div class="logo"><a href="/">&#128336; JS Digital Clock</a></div>
+          <div class="navigation">
+            <ul class="flex gap res-hidden">
+              <li><a href="#">About</a></li>
+              <li><a href="#">FAQ</a></li>
+            </ul>
+            <div class="hamburger res-flex justify-between">
+              <section class="bars"></section>
+              <section class="bars"></section>
+              <section class="bars"></section>
+              <ul class="mobile-navigation-links">
+                <li class="center"><a href="#">About</a></li>
+                <li class="center"><a href="#">FAQ</a></li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </header>
+
+      <main class="center">
+        <div class="app-wrapper flex tz-wrap">
+          <select id="timezone">
+            <option value="Africa/Lagos">Africa / Lagos</option>
+            <option value="Europe/London">Europe / London</option>
+            <option value="America/New_York">America / New York</option>
+            <option value="Asia/Tokyo">Asia / Tokyo</option>
+          </select>
+        </div>
+
+        <div class="app-wrapper flex time-display">
+          <section class="hours"></section>
+          <span class="colon">:</span>
+          <section class="minutes"></section>
+          <span class="colon">:</span>
+          <section class="seconds"></section>
+          <span class="period"></span>
+        </div>
+
+        <div class="app-wrapper day-name-wrap">
+          <section class="day"></section>
+        </div>
+
+        <div class="app-wrapper flex date-chips">
+          <div class="chip"><span class="chip-val day2"></span><span class="chip-lbl">Day</span></div>
+          <div class="chip"><span class="chip-val month"></span><span class="chip-lbl">Month</span></div>
+          <div class="chip"><span class="chip-val year"></span><span class="chip-lbl">Year</span></div>
+        </div>
+
+        <div class="app-wrapper progress-wrap">
+          <div class="prog-item">
+            <div class="prog-bar"><div class="prog-fill prog-h" id="prog-h"></div></div>
+            <span class="prog-label">Hours</span>
+          </div>
+          <div class="prog-item">
+            <div class="prog-bar"><div class="prog-fill prog-m" id="prog-m"></div></div>
+            <span class="prog-label">Minutes</span>
+          </div>
+          <div class="prog-item">
+            <div class="prog-bar"><div class="prog-fill prog-s" id="prog-s"></div></div>
+            <span class="prog-label">Seconds</span>
+          </div>
+        </div>
+      </main>
+
+      <footer class="center">
+        <p>&copy; <span class="year"></span> Digital Clock by HENRY</p>
+      </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/luxon@3/build/global/luxon.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
